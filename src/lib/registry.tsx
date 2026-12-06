@@ -132,6 +132,7 @@ import SismografoBackground from "../components/backgrounds/SismografoBackground
 import SistemaPlanetarioBackground from "../components/backgrounds/SistemaPlanetarioBackground";
 import SnowflakeBackground from "../components/backgrounds/SnowflakeBackground";
 import SombrasLargasBackground from "../components/backgrounds/SombrasLargasBackground";
+import SpiralCellsBackground from "../components/backgrounds/SpiralCellsBackground";
 import StarfishBackground from "../components/backgrounds/StarfishBackground";
 import StrandbeestBackground from "../components/backgrounds/StrandbeestBackground";
 import StringArtBackground from "../components/backgrounds/StringArtBackground";
@@ -310,6 +311,7 @@ export const registry: Record<string, ComponentType<any>> = {
   SistemaPlanetarioBackground,
   SnowflakeBackground,
   SombrasLargasBackground,
+  SpiralCellsBackground,
   StarfishBackground,
   StrandbeestBackground,
   StringArtBackground,
